@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic
+pyTelegramBotAPI
+requests
+python-dotenv
+bson
+https://dashboard.ngrok.com/get-started/setup/windows

@@ -1,0 +1,625 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "uz": "F Eshik",
+      "ru": "Дверь F",
+      "en": "Door F"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/pvCr94rB/1.png",
+      "https://i.ibb.co/wFrHKGRs/2.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Tutqich va mentešalar: Plastik\n- Mexanizm: Xitoy",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Ручки и петли: Пластиковые\n- Механизм: Китайский",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Aluminum\n- Handles and hinges: Plastic\n- Mechanism: Chinese"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F"
+  },
+  {
+    "id": 2,
+    "name": {
+      "uz": "F1 Eshik",
+      "ru": "Дверь F1",
+      "en": "Door F1"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/Kj9zBbDG/3.png",
+      "https://i.ibb.co/Vd4CY31/4.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Tutqich va mentešalar: Plastik\n- Mexanizm: Xitoy",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Ручки и петли: Пластиковые\n- Механизм: Китайский",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Aluminum\n- Handles and hinges: Plastic\n- Mechanism: Chinese"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F1"
+  },
+  {
+    "id": 3,
+    "name": {
+      "uz": "F2 Eshik",
+      "ru": "Дверь F2",
+      "en": "Door F2"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/hxh8cXFK/5.png",
+      "https://i.ibb.co/20ZdDK2M/6.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiyccc (F1 ga nisbatan kengaytirilgan)\n- Tutqich va mentešalar: Plastik (3 ta menteša)",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая (увеличенная по сравнению с F1)\n- Ручки и петли: Пластиковые (3 петли)",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Aluminum (extended compared to F1)\n- Handles and hinges: Plastic (3 hinges)"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F2"
+  },
+  {
+    "id": 4,
+    "name": {
+      "uz": "F3 Eshik",
+      "ru": "Дверь F3",
+      "en": "Door F3"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/gbdjwy33/7.png",
+      "https://i.ibb.co/rqtmgr9/8.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Plastik\n- Tutqich va mentešalar: Metall\n- Mexanizm: Maxsus",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Пластиковая\n- Ручки и петли: Металлические\n- Механизм: Специальный",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Plastic\n- Handles and hinges: Metal\n- Mechanism: Special"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F3"
+  },
+  {
+    "id": 5,
+    "name": {
+      "uz": "F4 Eshik",
+      "ru": "Дверь F4",
+      "en": "Door F4"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/3Y4BhGMm/9.png",
+      "https://i.ibb.co/XqyXQQ2/10.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Plastik",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Пластиковая",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Plastic"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F4"
+  },
+  {
+    "id": 6,
+    "name": {
+      "uz": "F5 Eshik",
+      "ru": "Дверь F5",
+      "en": "Door F5"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/Rp2sPZFm/11.png",
+      "https://i.ibb.co/wrR9ftK2/12.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Plastik\n- Tutqich va mentešalar: Metall",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Пластиковая\n- Ручки и петли: Металлические",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Plastic\n- Handles and hinges: Metal"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F5"
+  },
+  {
+    "id": 7,
+    "name": {
+      "uz": "F6 Eshik",
+      "ru": "Дверь F6",
+      "en": "Door F6"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/xtdQGK83/13.png",
+      "https://i.ibb.co/FqcVx2yk/14.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Mentešalar: Turkiya plastigi\n- Tutqich: Egri to‘siqcha\n- Konstruktsiya: Ikki qanotli mayatnik eshik\n- Xususiyatlar: Shisha oynachalar\n- Ochildi yo‘nalishi: Ikkala tomonga",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Петли: Турецкие пластиковые\n- Ручка: Изогнутый отбойник\n- Конструкция: Двухстворчатая маятниковая дверь\n- Особенности: Стеклянные иллюминаторы\n- Направление открытия: В обе стороны",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Aluminum\n- Hinges: Turkish plastic\n- Handle: Curved bumper\n- Design: Double-leaf swing door\n- Features: Glass windows\n- Opening direction: Both sides"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F6"
+  },
+  {
+    "id": 8,
+    "name": {
+      "uz": "F7 Eshik",
+      "ru": "Дверь F7",
+      "en": "Door F7"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/v46fBbnB/15.png",
+      "https://i.ibb.co/DffTrMCW/16.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Mentešalar: Turkiya plastigi\n- Tutqich: PVX egri to‘siqcha\n- Konstruktsiya: Bir qanotli mayatnik eshik",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Петли: Турецкие пластиковые\n- Ручка: Изогнутый отбойник из ПВХ\n- Конструкция: Одностворчатая маятниковая дверь",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame: Aluminum\n- Hinges: Turkish plastic\n- Handle: PVC curved bumper\n- Design Single-leaf swing door"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F7"
+  },
+  {
+    "id": 9,
+    "name": {
+      "uz": "F8 Eshik",
+      "ru": "Дверь F8",
+      "en": "Door F8"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/6cBwbLss/17.png",
+      "https://i.ibb.co/Z1hd3L4Z/18.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Tutqich va mentešalar: Metall\n- Konstruktsiya: Süriluvchi eshik\n- Xususiyatlar: Maxsus rels va roliklar, tutqich va tutqich mexanizmi, pastki ramkasiz (arava va transport uchun)",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Ручки и петли: Металлические\n- Конструкция: Откатная дверь\n- Особенности: Специальный рельс и ролики, ручка и рычаг для открытия, отсутствие нижней рамы (для заезда тележек и транспортных средств)",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame Aluminum",
+      "Handles and hinges": "Metal",
+      "Design": "Sliding door",
+      "Features": "Special rail and rollers, handle and opening lever, no bottom frame (for carts and vehicles)"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F8"
+  },
+  {
+    "id": 10,
+    "name": {
+      "uz": "F9 Eshik",
+      "ru": "Дверь F9",
+      "en": "Door F9"
+    },
+    "price": 100,
+    "category": "eshik",
+    "images": [
+      "https://i.ibb.co/SDhMZV7t/19.png",
+      "https://i.ibb.co/mVJQx07B/20.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Konstruktsiya: Süriluvchi eshik (F8 bilan o‘xshash)\n- Xususiyatlar: Zanjirli qulflash mexanizmi, tutqichsiz dizayn",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Конструкция: Откатная дверь, аналогичная F8\n- Особенности: Механизм замка представлен цепью, отсутствие ручки",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame Aluminum",
+      "Design": "Sliding door (similar to F8)",
+      "Features": "Chain-based lock mechanism, no handle"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 11,
+    "name": {
+      "uz": "WALK-IN Muzlatish Kamerasi",
+      "ru": "WALK-IN Морозильная Камера",
+      "en": "WALK-IN Freezer Cold Room"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/YyT6h0W0/23.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Bizning muzlatish va sovutish kameralarimiz idealdir. Ular dorilar, gullar, goʻsht, baliq, mevalar va muzqaymoqni ishonchli saqlashni taʼminlaydi. Innovatsion yechimlarimiz bilan mahsulotlaringiz har doim yangi va sifatli boʻladi. Kameralarimizni tanlab, siz ishonchlilik, energiya samaradorligi va eng yuqori saqlash standartlarini tanlaysiz.",
+      "ru": "Наши холодильные и морозильные камеры идеально подходят для долговременного сохранения свежести вашей продукции. Они обеспечивают надежное хранение лекарств в медицинских учреждениях, цветов, мяса, рыбы, фруктов и мороженого. Благодаря нашим инновационным решениям ваша продукция всегда остается свежей и качественной независимо от условий хранения. Выбирая наши камеры, вы выбираете надежность, энергоэффективность и высочайшие стандарты хранения.",
+      "en": "Our refrigeration and freezing chambers are perfect for long-term preservation of your products' freshness. They provide reliable storage for medicines in medical institutions, flowers, meat, fish, fruits, and ice cream. With our innovative solutions, your products will always remain fresh and high-quality regardless of storage conditions. By choosing our chambers, you choose reliability, energy efficiency, and the highest storage standards."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "WALK-IN-F"
+  },
+  {
+    "id": 12,
+    "name": {
+      "uz": "Muzqaymoq uchun kamera",
+      "ru": "Камера для мороженого",
+      "en": "Ice Cream Storage Chamber"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/twc1XRfc/25.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Harorat rejimi: -20°C dan -25°C gacha — muzqaymoqni uzoq muddatli saqlash uchun ideal. Xususiyatlar: Turli xil muzqaymoqlarni tartibli joylashtirish va qulay kirish uchun maxsus panjaralar yoki javonlar bilan jihozlangan.",
+      "ru": "Температурный режим: от -20°C до -25°C — идеально для длительного хранения мороженого. Особенности: Оснащена специальными решетками или полками для удобной организации и доступа к различным видам мороженого.",
+      "en": "Temperature range: from -20°C to -25°C — ideal for long-term ice cream storage. Features: Equipped with special racks or shelves for convenient organization and easy access to various types of ice cream."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 13,
+    "name": {
+      "uz": "Sabzavot va mevalar uchun kamera",
+      "ru": "Камера для овощей и фруктов",
+      "en": "Vegetable and Fruit Storage Chamber"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/VMyB8JgM/26.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Harorat rejimi: +4°C dan +10°C gacha — sabzavot va mevalarni uzoq muddatli saqlash uchun ideal. Xususiyatlar: Optimal shamollatish va sozlanishi mumkin bo‘lgan namlik meva va sabzavotlarning saqlash muddatini uzaytiradi. Qulay tashkil etish uchun turli javon va savatlar bilan jihozlangan.",
+      "ru": "Температурный режим: от +4°C до +10°C — идеальный для длительного хранения овощей и фруктов. Особенности: Оптимальная вентиляция и регулируемая влажность продлевают срок хранения продукции. Оснащена различными полками и корзинами для удобной организации.",
+      "en": "Temperature range: from +4°C to +10°C — ideal for long-term storage of vegetables and fruits. Features: Optimal ventilation and adjustable humidity extend the shelf life of produce. Equipped with various shelves and baskets for convenient organization."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 14,
+    "name": {
+      "uz": "Mol go‘shti uchun kamera",
+      "ru": "Камера для говядины",
+      "en": "Beef Storage Chamber"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/cKxQGBF7/27.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Harorat rejimi: +1°C dan +4°C gacha — yangi mol go‘shtini optimal saqlash uchun mo‘ljallangan. Xususiyatlar: Mol go‘shtining turli qismlarini alohida saqlash uchun zonalarga bo‘lingan bo‘lib, bu har bir qism uchun eng qulay saqlash sharoitini ta’minlaydi.",
+      "ru": "Температурный режим: от +1°C до +4°C — предназначена для оптимального хранения свежей говядины. Особенности: Разделена на зоны для различных частей мяса, что обеспечивает поддержание оптимальных условий хранения для каждой из них.",
+      "en": "Temperature range: from +1°C to +4°C — designed for optimal storage of fresh beef. Features: Divided into zones for different beef cuts, ensuring ideal storage conditions for each section."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 15,
+    "name": {
+      "uz": "Baliq uchun kamera",
+      "ru": "Камера для рыбы",
+      "en": "Fish Storage Chamber"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/MDvBt4Zq/28.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Harorat rejimi: -2°C dan +2°C gacha — baliqning yangiligini saqlash uchun mo‘ljallangan. Xususiyatlar: Namlikni saqlab turish uchun suv oqizish imkoniyatiga ega maxsus javonlar yoki laganlar bilan jihozlangan.",
+      "ru": "Температурный режим: от -2°C до +2°C — предназначена для сохранения свежести рыбы. Особенности: Оснащена специальными полками или поддонами с возможностью слива воды для поддержания влажности.",
+      "en": "Temperature range: from -2°C to +2°C — designed to preserve the freshness of fish. Features: Equipped with special shelves or trays with water drainage capability to maintain humidity."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 16,
+    "name": {
+      "uz": "Dorilar uchun kamera",
+      "ru": "Камера для лекарств",
+      "en": "Medicine Storage Chamber"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/d7V33qB4/29.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Harorat rejimi: +2°C dan +8°C gacha — dorilarning xavfsiz saqlanishini ta’minlash uchun mo‘ljallangan. Xususiyatlar: Haroratni nazorat qilish tizimi va favqulodda signal funksiyasi bilan jihozlangan.",
+      "ru": "Температурный режим: от +2°C до +8°C — предназначена для безопасного хранения лекарственных средств. Особенности: Оснащена системой мониторинга температуры и функцией аварийного оповещения для обеспечения сохранности фармацевтических препаратов.",
+      "en": "Temperature range: from +2°C to +8°C — designed for safe storage of medicines. Features: Equipped with a temperature monitoring system and emergency alert function to ensure the safety of pharmaceuticals."
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 17,
+    "name": {
+      "uz": "konditsioner",
+      "ru": "konditsioner9",
+      "en": "konditsioner"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/SY53hFB/30.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Konstruktsiya: Süriluvchi eshik (F8 bilan o‘xshash)\n- Xususiyatlar: Zanjirli qulflash mexanizmi, tutqichsiz dizayn",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Конструкция: Откатная дверь, аналогичная F8\n- Особенности: Механизм замка представлен цепью, отсутствие ручки",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame Aluminum",
+      "Design": "Sliding door (similar to F8)",
+      "Features": "Chain-based lock mechanism, no handle"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 18,
+    "name": {
+      "uz": "konditsioner",
+      "ru": "konditsioner9",
+      "en": "konditsioner"
+    },
+    "price": 100,
+    "category": "konditsioner",
+    "images": [
+      "https://i.ibb.co/ynbFCf2q/31.png"
+    ],
+    "short": {
+      "uz": "Material: Sandwich panel",
+      "ru": "Материал: Сэндвич панели",
+      "en": "Material: Sandwich panel"
+    },
+    "desc": {
+      "uz": "Xususiyatlar:\n- Material: Sandwich panellar\n- Ramka: Alyuminiy\n- Konstruktsiya: Süriluvchi eshik (F8 bilan o‘xshash)\n- Xususiyatlar: Zanjirli qulflash mexanizmi, tutqichsiz dizayn",
+      "ru": "Характеристики:\n- Материал: Сэндвич панели\n- Рама: Алюминиевая\n- Конструкция: Откатная дверь, аналогичная F8\n- Особенности: Механизм замка представлен цепью, отсутствие ручки",
+      "en": "Specifications:\n- Material: Sandwich panels\n- Frame Aluminum",
+      "Design": "Sliding door (similar to F8)",
+      "Features": "Chain-based lock mechanism, no handle"
+    },
+    "warranty": "6 oy",
+    "stock": 6,
+    "sku": "DR-F9"
+  },
+  {
+    "id": 23,
+    "name": {
+      "uz": "Panel",
+      "ru": "Панель для ворот",
+      "en": "Panel for Gates"
+    },
+    "price": 100,
+    "category": "panel",
+    "images": [
+      "https://i.ibb.co/xXLs438/22.png"
+    ],
+    "short": {
+      "uz": "Issiqlikni yaxshi saqlaydi",
+      "ru": "Хорошо сохраняет тепло",
+      "en": "Keeps heat well"
+    },
+    "desc": {
+      "uz": "Sendvich panel. Yuqori issiqlik izolyatsiyasi. O'lchamlari o'zgaruvchan.",
+      "ru": "Сэндвич панель. Высокая теплоизоляция. Изменяемые размеры.",
+      "en": "Sandwich panel. High thermal insulation. Variable dimensions."
+    },
+    "warranty": "6 oy",
+    "stock": 3,
+    "sku": "PN-01",
+    "options": [
+      {
+        "type": "size",
+        "name": {
+          "uz": "O‘lcham",
+          "ru": "Размер",
+          "en": "Size"
+        },
+        "values": [
+          {
+            "value": "5cm",
+            "price_adjust": 0
+          },
+          {
+            "value": "8cm",
+            "price_adjust": 2
+          },
+          {
+            "value": "10cm",
+            "price_adjust": 35
+          },
+          {
+            "value": "15cm",
+            "price_adjust": 43
+          }
+        ]
+      },
+      {
+        "type": "lock_type",
+        "name": {
+          "uz": "Qulf turi",
+          "ru": "Тип замка",
+          "en": "Lock Type"
+        },
+        "values": [
+          {
+            "value": "Zamokli",
+            "price_adjust": 0
+          },
+          {
+            "value": "Zamoksiz",
+            "price_adjust": 15
+          }
+        ]
+      },
+      {
+        "type": "color",
+        "name": {
+          "uz": "Rang",
+          "ru": "Цвет",
+          "en": "Color"
+        },
+        "values": [
+          {
+            "value": "Barcha ranglar mavjud",
+            "price_adjust": 0
+          }
+        ]
+      }
+    ]
+  },
+   {
+    "name": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "price": 23333333333,
+    "images": [
+      "https://i.ibb.co/jZqgkMrT/1.png"
+    ]
+  }
+,
+  {
+    "id": 24,
+    "name": {
+      "uz": "Panel",
+      "ru": "Дверь F20",
+      "en": "Door F20"
+    },
+    "price": 100,
+    "category": "panel",
+    "images": [
+      "https://i.ibb.co/1jsNDYx/21.png"
+    ],
+    "short": {
+      "uz": "Issiqlikni yaxshi saqlaydi",
+      "ru": "Хорошо сохраняет тепло",
+      "en": "Keeps heat well"
+    },
+    "desc": {
+      "uz": "Sandwich panel · Yengil konstruktsiya",
+      "ru": "Сэндвич панель · Лёгкая конструкция",
+      "en": "Sandwich panel · Lightweight construction"
+    },
+    "warranty": "6 oy",
+    "stock": 3,
+    "sku": "DR-F20",
+    "options": [
+      {
+        "type": "color",
+        "name": {
+          "uz": "Rang",
+          "ru": "Цвет",
+          "en": "Color"
+        },
+        "values": [
+          {
+            "value": "Barcha ranglar mavjud",
+            "price_adjust": 0
+          }
+        ]
+      }
+    ]
+  }]
+ 

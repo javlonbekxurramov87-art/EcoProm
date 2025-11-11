@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel — Mahsulot qo‘shish</title>
+  <style>
+    body { font-family: sans-serif; max-width: 400px; margin: 30px auto; }
+    input, textarea, button { width: 100%; padding: 10px; margin: 5px 0; }
+    button { background: #2a9d8f; color: white; border: none; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h2>🧑‍💼 Mahsulot qo‘shish</h2>
+  <input id="name" placeholder="Mahsulot nomi">
+  <input id="price" placeholder="Narxi (so‘mda)">
+  <textarea id="desc" placeholder="Tavsif"></textarea>
+  <input id="img" placeholder="Rasm URL">
+  <button onclick="addProduct()">Qo‘shish</button>
+
+  <p id="msg"></p>
+
+  <script>
+    async function addProduct() {
+      const data = {
+        name: document.getElementById('name').value,
+        price: parseFloat(document.getElementById('price').value),
+        desc: document.getElementById('desc').value,
+        img: document.getElementById('img').value
+      };
+      const res = await fetch("http://127.0.0.1:8000/products/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+      });
+      const result = await res.json();
+      document.getElementById('msg').innerText = result.message || "Xatolik";
+    }
+  </script>
+</body>
+</html>

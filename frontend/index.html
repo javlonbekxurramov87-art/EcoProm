@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecoprom Mini WebApp</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 20px; }
+    button { background: #2a9d8f; color: white; border: none; padding: 10px 20px; border-radius: 10px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>🛍 Ecoprom Katalog</h1>
+  <p>Mahsulotlarni tanlang va buyurtma bering</p>
+  <button onclick="sendOrder()">Buyurtma berish</button>
+
+  <script>
+    const tg = window.Telegram.WebApp;
+    tg.expand(); // mini appni to‘liq ekranga ochadi
+
+    function sendOrder() {
+      tg.sendData(JSON.stringify({ action: "buy", product_id: 123 })); // botga qaytadi
+    }
+  </script>
+</body>
+</html>
